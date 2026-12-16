@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite the version of the preprint used in your work."
+title: "Exact centralizers of minimal Cantor actions"
+type: software
+authors:
+  - family-names: Nie
+    given-names: Zirun
+    affiliation: "Qiuzhen College, Tsinghua University"
+version: "1.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/GhoulRabbit/minimal-action-centralizers"
+url: "https://ghoulrabbit.github.io/minimal-action-centralizers/"
+preferred-citation:
+  type: report
+  title: "Exact centralizers of minimal Cantor actions"
+  authors:
+    - family-names: Nie
+      given-names: Zirun
+  year: 2026
+  month: 12
+  version: "1.0"
+  url: "https://github.com/GhoulRabbit/minimal-action-centralizers/tree/v1.0"

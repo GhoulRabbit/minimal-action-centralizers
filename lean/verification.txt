@@ -1,0 +1,38 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Mathlib pin in lakefile.toml. Fresh build with -DwarningAsError=true.
+Only the named mathematical statements below are checked.
+
+Orbit/Match.lean  SHA-256 3ba7f92601d3ebc822b9b231d9d0eb9c71651be8842d00e1a6ae1a0abba6b940
+Orbit/Budget.lean  SHA-256 fd49496c7bc346240e2da7b817a6f5dfc317e786ec3d8171124d4b5799ca2b02
+Orbit/Overlap.lean  SHA-256 dea3f7ac0f1bd9404c7b3b60a5194bb5effaf823f1dd52dde73f93fea1d59390
+Orbit/Central.lean  SHA-256 2d2915ae0f690eaa6e7f54de9cb0f51d17c1a624afaa5f5c774c64843d249ea0
+Orbit/Recognition.lean  SHA-256 6b056463b1a290a7cb6d306f3c9a114ed1c33bb4a167c90f1b95caeec426382c
+Orbit.lean  SHA-256 9fc9b354a474fc7df8669f7ae35f4f16c64af71daf7c9fc1d12affe5ee30dbbd
+
+Orbit.recoverTwo  [Quot.sound, propext]
+Orbit.mem_misses  [Classical.choice, Quot.sound, propext]
+Orbit.rest_card  [Classical.choice, Quot.sound, propext]
+Orbit.switch  [Classical.choice, Quot.sound, propext]
+Orbit.misses_bound  [Classical.choice, Quot.sound, propext]
+Orbit.many_misses_bound  [Classical.choice, Quot.sound, propext]
+Orbit.excess_bound  [Classical.choice, Quot.sound, propext]
+Orbit.union_small  [Classical.choice, Quot.sound, propext]
+Orbit.simultaneous  [Classical.choice, Quot.sound, propext]
+Orbit.offsets_card  [Classical.choice, Quot.sound, propext]
+Orbit.offset_of_rows  [Classical.choice, Quot.sound, propext]
+Orbit.back  [Quot.sound, propext]
+Orbit.sparse_hitting  [Classical.choice, Quot.sound, propext]
+Orbit.spill_card  [Classical.choice, Quot.sound, propext]
+Orbit.eliminate  [Classical.choice, Quot.sound, propext]
+Orbit.central_diag  [Quot.sound, propext]
+Orbit.left_injective  [Classical.choice, Quot.sound, propext]
+Orbit.right_injective  [Classical.choice, Quot.sound, propext]
+Orbit.mark  [Classical.choice, Quot.sound, propext]
+Orbit.commute_maps  [Classical.choice, Quot.sound, propext]
+Orbit.covers  [Classical.choice, Quot.sound, propext]
+Orbit.exact_centralizer  [Classical.choice, Quot.sound, propext]
+Orbit.translation  [Classical.choice, Quot.sound, propext]
+Orbit.detects_maps  [Classical.choice, Quot.sound, propext]
+
+5 proof modules, one aggregate import, 24 theorems.
+Exit status 0.

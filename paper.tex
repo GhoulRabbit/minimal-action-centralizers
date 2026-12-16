@@ -1,0 +1,428 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=25mm,vmargin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,fontspec,unicode-math,microtype,needspace}
+\usepackage[hidelinks,unicode]{hyperref}
+\setmainfont{Times New Roman}
+\setmathfont{texgyretermes-math.otf}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\G}{\Gamma}
+\newcommand{\Om}{\Omega}
+\newcommand{\Nat}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\bb}{\{0,1\}}
+\newcommand{\one}{1}
+\newcommand{\cyl}{\operatorname{Cyl}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\head}[1]{\par\medskip\noindent\textbf{#1}\enspace}
+\newcommand{\sep}{\operatorname{Sep}}
+\newcommand{\ord}{\operatorname{ord}}
+\hypersetup{pdftitle={Exact centralizers of minimal Cantor actions},pdfauthor={Zirun Nie}}
+\begin{document}
+\begin{center}
+{\fontsize{19bp}{23bp}\selectfont\bfseries Exact centralizers of minimal Cantor actions\par}
+\vspace{5pt}{\large Zirun Nie\par}
+Qiuzhen College, Tsinghua University\par
+17 December 2026 \quad Version 1.0
+\end{center}
+
+\section*{Abstract}
+Let $G$ be countably infinite. We characterize the countable groups $H$ that occur as the full automorphism group of a free minimal Cantor $G$-system. The center of $G$ must embed in the center of $H$, and every such embedding can be prescribed. Every continuous equivariant self-map in our examples is invertible. In particular, a countable group with a specified central element of infinite order occurs with that element acting as a minimal homeomorphism. All nonzero powers have the same endomorphisms. We prove a simultaneous rigidity theorem for restrictions of binary shifts and obtain Cantor families of mutually disjoint realizations, topologically mixing of all orders. The main step separates two finite observations by a word that one observation can exhibit and the other must avoid. We preserve all previously specified finite intersections of translates, at every displacement, throughout this separation.
+
+\section{Prescribing the whole group}
+
+Suppose that $T$ is a minimal homeomorphism of the Cantor set. The powers of $T$ form an infinite cyclic subgroup of the center of its automorphism group. It is natural to try to prescribe the rest of the group by starting with an action of $\Z\times K$ and making the first factor minimal. There are two difficulties. Further symmetries may appear, and even the correct abstract group may place the powers of $T$ in the wrong position. For example, if $T$ is to generate the center of the integral Heisenberg group, two of its symmetries must have commutator $T$. A direct product with the time axis cannot give this marked group.
+
+For a compact metrizable $G$-space $X$, write $\End_G(X)$ for the monoid of continuous maps $X\to X$ commuting with the action, and $\Aut_G(X)$ for its units. Minimality means that every orbit is dense. It implies that every member of $\End_G(X)$ is onto. A system for which all these maps are invertible is called \emph{coalescent}. Group actions are on the left, and all acting groups are discrete.
+
+\begin{theorem}\label{main}
+Let $G$ be countably infinite and $H$ countable. A free minimal Cantor $G$-system with automorphism group isomorphic to $H$ exists if and only if there is an embedding
+\[
+                 \iota: Z(G)\longrightarrow Z(H).
+\]
+For each such $\iota$ there is a free minimal Cantor $G$-system $X$ and a group isomorphism $j:H\to\Aut_G(X)$ with
+\[
+       \End_G(X)=\Aut_G(X), \qquad j(\iota(c))x=cx
+                    \quad(c\in Z(G),\ x\in X).
+\]
+The action can be taken topologically mixing of all orders.
+\end{theorem}
+
+In this paper, mixing of all orders has the following topological meaning. Given nonempty open sets $U_1,\ldots,U_r$, there is a finite $K\subset G$ such that $\bigcap_i g_i^{-1}U_i$ is nonempty whenever $g_i g_j^{-1}\notin K$ for $i\ne j$. We impose no condition on invariant measures.
+
+\begin{corollary}\label{time}
+If $H$ is countable and $z\in Z(H)$ has infinite order, there is a free continuous action of $H$ on a Cantor set $X$ for which $T:x\mapsto zx$ is minimal and topologically mixing of all orders. For all $m,n\in\Z\setminus\{0\}$, the continuous maps $F:X\to X$ satisfying $FT^m=T^nF$ are exactly the translations $x\mapsto hx$ with $h\in H$ when $m=n$. There are no such maps when $m\ne n$. Every $T^m$, $m\ne 0$, is minimal.
+\end{corollary}
+
+The ambient action in this corollary has a binary symbolic model over $H$. When $H$ is much larger than $\langle z\rangle$, seeing a single coordinate along the time axis need not recover a point. We make no claim of expansiveness for the time map.
+
+\head{Earlier work.}
+Cortez and Petite \cite{CP} studied large centralizers, in particular embeddings of countable residually finite groups for minimal Cantor homeomorphisms. Zucker \cite[Theorem~1]{Z} proved that for arbitrary $G,H$ as in Theorem~\ref{main} there is a free minimal Cantor $G$-system whose automorphism group contains a copy of $H$. The distinction between containing and equalling $H$ is already visible for a time map and a finite $H$. Theorem~\ref{main} determines when one can arrange equality, including the position of the center.
+
+Frisch, Seward and Zucker \cite{FSZ} isolated the problem of making many subactions minimal on one space. Bernshteyn and Frisch \cite[Theorem~1.10 and Corollary~1.11]{BF} obtained the general existence theorem for countably many unbounded families of finite sets, even on a free binary subshift. Their space of asymptotic separators and their continuous local lemma are the starting point of our construction. We include proofs of the specialized insertion and continuous labeling statements. The new issue is to keep a word out of an entire image while exhibiting it in another image of the same space. The two images can use the very same coordinates, permuted in an arbitrary way.
+
+\head{An obstruction to a direct construction.}
+Suppose two binary observations $u,v$ are tested at $t_1,\ldots,t_N$ and $s_1,\ldots,s_N$. We would like a point $p$ for which no $y$ satisfies
+\[
+             u(t_i y)=v(s_i p)\qquad(1\le i\le N).
+\]
+We can plan many discrepancies on the left for every $y$, then reserve the sites on the right to exhibit our word. But at $y=hp$, the identity $t_i h=d s_j$ can place a planned discrepancy inside a reserved region. Even with very widely spaced samples this can happen at every index. If $s_i=t_i$, $h=1$ and $d=1$, all the collisions are diagonal. A derangement of the samples gives the opposite extreme.
+
+We use a small random selection of the reserved sites to specify both observations at once. For a fixed $h$, the collisions form a partial matching between the two copies of the index set. After identifying the copies, a large matching still supplies many trials on disjoint sets of indices. A trial that uses a single index is exactly where the hypothesis $v\ne u(d\,\cdot)$ enters. The reserve needed for these extra observations may have a much larger footprint. We choose the frequency of using it before choosing its size.
+
+\section{Restrictions of a single binary action}
+
+Fix a countably infinite group $\G$ with identity $1$. We use the action
+\[
+       (g x)(a)=x(ag)\qquad(x\in\bb^\G,\ a,g\in\G).
+\]
+A subshift is a nonempty closed invariant subset of this space, equipped with the product topology. An observation is a continuous map to a finite discrete set. Write $b(x)=x(1)$. We call a family $\cF$ of finite subsets of $\G$ unbounded if the cardinalities of its members are unbounded. We say $X$ is $\cF$-minimal if for every nonempty relatively open $U$ there is $E\in\cF$ such that $Ex$ meets $U$ for every $x$ in $X$. Taking all finite subsets of an infinite set $S$ expresses density of $Sx$ for every $x$, by compactness.
+
+\begin{theorem}\label{strong}
+Prescribe countably many unbounded families $\cF$ and countably many pairs $(s,t)$ of sequences of elements of $\G$, each sequence having distinct terms. There is a free binary subshift $X$ with the following properties.
+\begin{enumerate}
+\item It is minimal, $\cF$-minimal for every prescribed family, and topologically mixing of all orders.
+\item The functions $b(g\,\cdot)$, $g\in\G$, are pairwise distinct on $X$.
+\item For every prescribed pair and observations $u,v:X\to A$ with a common finite alphabet, the inclusion
+\begin{equation}\label{inc}
+  \{(v(s_i x))_{i\ge1}:x\in X\}
+  \ \subseteq\
+  \{(u(t_i y))_{i\ge1}:y\in X\}
+\end{equation}
+implies that $v(x)=u(hx)$ throughout $X$ for some $h\in\G$.
+\end{enumerate}
+\end{theorem}
+
+We first deduce the centralizer statements, assuming this theorem. A simultaneous version for different systems is proved in Section~\ref{many}.
+
+\begin{corollary}\label{restr}
+Let $\Delta_j\le\G$ be a countable list of infinite subgroups, and prescribe countably many homomorphisms $\theta:\Delta_j\to\G$ of infinite image, including the inclusions. There is one free, topologically mixing binary $\G$-shift, mixing of all orders, in which each $\Delta_j$ acts minimally. The continuous solutions $F:X\to X$ of
+\[
+       F(ax)=\theta(a)F(x) \qquad(a\in\Delta_j)
+\]
+are exactly the translations $x\mapsto hx$ for which $hah^{-1}=\theta(a)$ on $\Delta_j$. In particular,
+\[
+             \End_{\Delta_j}(X)=\Aut_{\Delta_j}(X)
+               =\{x\mapsto hx:h\in C_\G(\Delta_j)\}.
+\]
+\end{corollary}
+\begin{proof}
+In Theorem~\ref{strong} use the finite subsets of each $\Delta_j$. For each $\theta$ choose $s_i\in\Delta_j$ with $t_i=\theta(s_i)$ distinct. For a finite $K\subset\G$ containing $1$, take
+\[
+         u_K(x)=x|_K,\qquad v_K(x)=F(x)|_K.
+\]
+Inclusion \eqref{inc} holds with $y=F(x)$. Thus $F(x)|_K=(h_K x)|_K$ for some $h_K\in\G$. At the identity coordinate this says $b(F(x))=b(h_K x)$. Property 2 forces all $h_K$ to be the same element $h$. Exhausting $\G$ gives $F(x)=hx$. Freeness gives the conjugation equation, and the converse follows by substitution.
+\end{proof}
+
+In particular, all infinite finitely generated subgroups and all their infinite-image homomorphisms into $\G$ can be included at once. The system has no isolated points. Indeed, an isolated point in a minimal compact system would give an open orbit with closed invariant complement, so the space would be compact discrete, contradicting freeness of the infinite group. Hence the space is a Cantor set.
+
+\begin{proof}[Proof of Theorem~\ref{main} from Theorem~\ref{strong}]
+Every $c\in Z(G)$ acts by a homeomorphism commuting with all $G$-automorphisms, and freeness gives injectivity. For sufficiency, form the central quotient
+\[
+   \G=(G\times H)/\{(c,\iota(c)^{-1}):c\in Z(G)\}.
+\]
+Both factors embed in $\G$. If the class of $(a,h)$ centralizes $G$, then $([a,g],1)$ lies in the displayed kernel for every $g\in G$. Injectivity of $\iota$ forces $[a,g]=1$. Thus $a\in Z(G)$, and the class of $(a,h)$ is the class of $(1,\iota(a)h)$. This proves $C_\G(G)=H$. Apply Corollary~\ref{restr} to the embedded copy of $G$. The defining relation in the quotient gives the marking, and mixing of all orders passes to infinite subgroups.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{time}]
+Use $\G=H$, the subgroups $\langle z^m\rangle$ and the homomorphisms $z^m\mapsto z^n$. Conjugation by $h$ fixes $z^m$. Since $z$ has infinite order, the required equality holds precisely when $m=n$.
+\end{proof}
+
+For the Heisenberg example take the upper unitriangular integer matrices of size three and $z=I+E_{13}$. With the convention $[a,b]=aba^{-1}b^{-1}$, the transformations given by $I+E_{12}$ and $I+E_{23}$ have commutator $T$. Every continuous self-map commuting with $T^2$ is one of the matrix actions. In particular the marked time map lies in the commutator subgroup of its full centralizer.
+
+\section{A source for finite prescriptions}\label{source}
+
+We describe the ingredients of \cite[Sections~2, 5 and 6]{BF} that we need. Two details will matter later. We can use different finite supports in the same construction, and we can keep a free source after each modification.
+
+List the finite symmetric subsets of $\G$ containing $1$ as $(L_n)_{n\ge1}$, with infinite repetitions. In a binary labeling of $\G$ connect $a$ to $\ell a$ for $\ell\in L_n$ and consider the components of each color. Let $\sep_n$ be the labelings for which all these monochromatic components are finite. For each vertex, finiteness of its component is open, as a finite component with its boundary certifies the condition. It is dense, since one can surround the finite set of prescribed coordinates and that vertex by a boundary of the color opposite the vertex. Hence $\sep_n$ is dense $G_\delta$. Put
+\[
+          \Om=\operatorname{Free}\left(\prod_{n\ge1}\sep_n\right),
+\]
+where the free part consists of points with trivial stabilizer. The shift acts in each layer. Freeness is a dense $G_\delta$ condition in the full product, by the availability of unused layers. Thus $\Om$ is a zero-dimensional Polish space dense in the full product. Every consistent finite specification occurs, including arbitrary finite data in the layers with $L_n=\{1\}$.
+
+A \emph{patch} is a binary prescription on finitely many pairs $(n,a)$ of layer and group coordinate. Its support in layer $n$ is $D_n$. Choose a finite footprint $P$ containing $1$ and all $L_nD_n$. A patch at $y\in\Om$ asks that $\rho(y)$ have those coordinates, where $\rho$ is to be one continuous equivariant map $\Om\to\Om$. It prescribes the values in layer $n$ at the sites $D_n y$ of the orbit. Such prescriptions can be imposed as follows.
+
+\begin{lemma}[Insertion with different supports]\label{insert}
+Take a finite list of patches, each with a clopen set of centers in $\Om$. Suppose the sets $Py$ over all requests (a patch and one of its centers $y$) are pairwise disjoint, using each patch's own footprint. Then all requests hold for a continuous equivariant map $\rho:\Om\to\Om$.
+\end{lemma}
+\begin{proof}
+Choose $m$ containing all prescribed layer indices in $[1,m]$. For layer $n\le m$, let $D$ be the union of its supports over the list. Pick a layer of the input corresponding to a symmetric set $L$ containing
+\[
+                   L_n\ \cup\ L_n DD^{-1} L_n.
+\]
+Use its identity bit as an initial coloring of the orbit, then write the requested values on $D_ny$ for each center, with $D_n$ from that request. The modified coloring is a continuous function on $\Om$, because each modification is specified on finitely many translates of clopen sets. Its equivariant name assigns to $x$ the coloring evaluated at $ax$, $a\in\G$.
+
+Within the modified sites edges of the $L_n$-graph cannot join different requests, by disjointness of footprints. An infinite monochromatic component would therefore contain infinitely many unmodified sites. Any path in this component between two such sites can be shortened by replacing each passage through a single request with a step in $L_n DD^{-1} L_n$. The unmodified vertices along the path all have the original color. This contradicts finiteness of the original $L$-components. For $n>m$ copy each original layer into a distinct layer with the same $L_n$ and fill the remaining layers by matching original layers. The copies preserve freeness.
+\end{proof}
+
+We also use the following specialization of the continuous Lovász local lemma \cite[Theorem~6.6]{BF}. For a finite alphabet $B$ and nonempty finite $W\subset\G$, a test samples the labels at $Wx$ and rejects a specified set of $W$-words. Its probability $p$ is taken under independent uniform labels.
+
+\begin{lemma}[Two rounds of the local lemma]\label{lll}
+If $e^2p|W|^4<1$, there exists a continuous labeling $f:\Om\to B$ for which the test accepts at every $x$.
+\end{lemma}
+\begin{proof}
+If $p=0$ the assertion is immediate. Use the layer for $WW^{-1}$ to divide each orbit into colors zero and one, each with finite monochromatic components. The variables of a test in either color belong to a single component of that color. Put $d=|W|^2$. The set of tests sharing any variable with a given test has size at most $d$, including the test itself.
+
+In each zero component, temporarily choose its labels independently. For each test touching it, declare failure if the conditional probability of rejection, after fixing these labels, exceeds $\sqrt p$. By Markov's inequality the failure probability is at most $\sqrt p$. The failure events depend only on the zero variables of their respective tests. The finite symmetric local lemma applies since $ed\sqrt p<1$, so we can label the component avoiding every failure. Tests using only zero variables now pass. On each one component the remaining rejection probabilities are at most $\sqrt p$ and the same finite local lemma finishes the choice.
+
+For continuity, fix a lexicographic order on $\Om$ from a listing of all binary coordinates. In each component take the first successful assignment in vertex order, using a fixed order of $B$. Freeness makes the finitely many comparisons locally constant. The finite component and its boundary are determined locally, as are all tests touching it. In the second round only finitely many first-round answers enter. The resulting choices define a continuous labeling on the space, with identical choices whenever the same component is examined from different points.
+\end{proof}
+
+\section{Refinements that keep old intersections}\label{preserve}
+
+A stage of the construction is a continuous equivariant map $\phi:\Om\to\bb^\G$. Its compact image closure is denoted by $X_\phi$. A refinement has the form $\phi\rho$, with $\rho$ as in Lemma~\ref{insert}, and $X_{\phi\rho}\subseteq X_\phi$. Clopen conditions on the image closure can be tested on $\phi(\Om)$. In particular, every stage is mixing of all orders. For a finite list of clopen sets meeting $X_\phi$, pull them back to $\Om$ and choose a patch in each preimage. Far enough apart, their translates have disjoint supports and can be realized at once by density of $\Om$.
+
+Fix a finite collection $\cB$ of ambient clopen sets in $\bb^\G$ and an integer $r\ge1$. A refinement \emph{preserves} $(\cB,r)$ if it preserves the truth of every assertion
+\begin{equation}\label{pres}
+          X_\phi\cap\bigcap_{i=1}^k g_i^{-1} B_i\ne\varnothing,
+        \qquad k\le r,\quad B_i\in\cB,\quad g_i\in\G.
+\end{equation}
+There are usually infinitely many assertions. Shrinking the space preserves all negative answers.
+
+\begin{lemma}\label{catalog}
+There is a finite list of patches with footprints such that every positive instance of \eqref{pres} can be secured by at most $r$ patches from the list, placed with disjoint footprints. More precisely, these placements are at sites $a_j x$, and every $z\in\Om$ with the indicated patches at $a_j z$ satisfies $\phi(z)\in\bigcap_i g_i^{-1}B_i$.
+\end{lemma}
+\begin{proof}
+Work with the collection of clopen preimages in $\Om$, discarding empty sets. For each choose a patch contained in it and enlarge the footprints to a common $P$. If all $Pg_i$ are disjoint we are done. Otherwise $g_j=d g_i$ for some $i\ne j$ and $d\in P^{-1}P$. Replace the two preimage conditions $g_i z\in U$, $g_j z\in V$ by
+\[
+                      g_i z\in U\cap d^{-1}V.
+\]
+Enlarge the collection by the finitely many possible intersections and apply induction with $r-1$. Take the union of the lists, retaining the footprints used at each step. The one-condition case follows by choosing a single patch. A positive instance on the closure is positive on the image, so the reduction never requires securing an empty intersection.
+\end{proof}
+
+Here and below sites in an orbit are identified with their group indices relative to a chosen point. This is legitimate by freeness. Enlarging a footprint requires increasing separations, so we specify explicitly which lists have been fixed before choosing the sites.
+
+\head{Selecting protected requests.}
+The following elementary device allows different configurations of requests to occur at different points of the source. A finite list of options is given. Each option is a finite collection of patch placements at prescribed offsets from a center, with pairwise disjoint translated footprints within the option. Denote the union of these footprints, together with $1$, by $Q$ for that option. We may have several layers of options, with at most one proposal per site in each layer. A proposal consists of choosing an option or leaving the site blank.
+
+We use a distinct finite block of unrestricted input layers ($L_n=\{1\}$) for each layer of proposals. Decode their bits at the identity by a surjection onto the available choices including blank. This is a clopen rule, and arbitrary finite choices at distinct sites and layers can be realized. Fix also one or more finite sets of test sites $R\subset\G$. Reject both proposals in each of the following conflicts.
+\begin{enumerate}
+\item The two unions of footprints, including their centers, intersect.
+\item They are in the same layer, and each union meets $Rx$ for the same $x$ and the same test set $R$.
+\end{enumerate}
+The decisions are clopen. Indeed, for fixed options the relative positions of conflicting centers lie in a finite set, contained in $Q'^{-1}Q$ or $Q'^{-1}RR^{-1}Q$ with the two footprints in a suitable order.
+
+At every $Rx$, at most one surviving proposal from each layer meets the set. Any specified finite collection of mutually compatible proposals occurs together somewhere, by leaving all potential competitors blank on a finite set. In particular, we can use $r$ layers with the single patches of Lemma~\ref{catalog} as options in each. For any given positive instance of \eqref{pres}, propose its at most $r$ placements in distinct layers. They are compatible, hence are retained at some point $x$. A map $\rho$ honoring all retained requests gives a witness $\phi(\rho(x))$. This proves preservation for \emph{all} displacements using the same finite rule. Additional layers, blank near these placements, do not affect the argument.
+
+\head{Many simultaneous tests.}
+Call the following requests ordinary to distinguish them from the protected ones. Choose a nonempty finite list of ordinary patches with common footprint $P$, write $D=P^{-1}P$, and give each list entry its own label. A row consists of one or two sites, with a prescribed label at each site. Consider $N$ rows whose sites $a$ have pairwise disjoint sets $Da$, across and within rows.
+
+\begin{lemma}\label{rows}
+There is $\eta>0$ depending only on the ordinary list and $P$ such that for every sufficiently large $N$ there are clopen sets of ordinary requests with disjoint footprints that meet the following requirement. For every $x\in\Om$, at least $\eta N$ rows receive the designated requests at all their sites $ax$. The choices can be made for any assignment of the row labels.
+\end{lemma}
+\begin{proof}
+Label sites independently with the list labels and one blank, uniformly. A nonblank label at $y$ gives a request if all other sites in $Dy$ are blank. The resulting $P$-footprints are disjoint. With $q$ list labels a given row succeeds with probability at least $p_0=(q+1)^{-2|D|}$, and the rows at a fixed $x$ are independent. With $\eta=p_0/2$, the probability of fewer than $\eta N$ successes is at most $\exp(-p_0N/8)$ by the binomial lower-tail bound. The test uses $W=\bigcup_a Da$, of size at most $2N|D|$. Its rejection probability satisfies Lemma~\ref{lll} for all sufficiently large $N$. Apply that lemma and use the same isolation rule.
+\end{proof}
+
+\begin{lemma}\label{basic}
+A stage can be refined, preserving any fixed $(\cB,r)$, so as to satisfy the request in either of the following situations.
+\begin{enumerate}
+\item For an unbounded family $\cF$ and ambient clopen $B$ meeting $X_\phi$, some $E\in\cF$ must satisfy $Ex\cap B\ne\varnothing$ for every point of the new compact space.
+\item If the identity bit has distinct translates on $X_\phi$, a specified $g\ne1$ must have no fixed point on the new compact space.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+In both cases use Lemma~\ref{catalog} for the protected patches. If their footprints are contained in $P_*$ and the ordinary footprint is $P$, choose the sites $a$ so that the sets
+\[
+                    Da,\qquad P_*^{-1}Pa
+\]
+are disjoint as $a$ varies, for each of the two families. This requires avoiding only a fixed finite list of relative positions. Select protected requests in $r$ layers using $R=\bigcup_a Pa$. Keep all of them, deleting ordinary requests whose footprints meet a protected one. A protected placement spoils at most one site in the test at $x$ by the second separation condition. Hence at most $r$ rows at $x$ are lost. Choose $N$ with $\eta N>r$. Lemma~\ref{insert} now realizes all remaining requests. At least one row succeeds at every point, and the conclusion passes to the compact closure whenever it is expressed by a finite union of clopen tests.
+
+For the first assertion use a single ordinary patch forcing $\phi(z)\in B$. Take $N$ separated sites from some $E\in\cF$. This is possible by greedy selection, since each site rules out only boundedly many others. The rows are singletons.
+
+For the second assertion write $b_\phi=b\circ\phi$. If $g$ has finite conjugacy class, its centralizer is infinite. Take a patch forcing $b_\phi(z)\ne b_\phi(gz)$ and choose the singleton sites in $C_\G(g)$. A success at $a$ distinguishes the coordinates $a$ and $ag$. If the conjugacy class is infinite, take patches forcing $b_\phi=0$ and $b_\phi=1$ and use rows $(a,ag)$ with these respective labels. To separate the two sites in a row, choose $a$ with $aga^{-1}$ outside the fixed finite exclusion set. Infinitely many such $a$ remain, and separation from the earlier rows excludes only finitely many. Again a success distinguishes $a$ and $ag$. In both cases the disjunction over the finite list excludes a fixed point for $g$.
+\end{proof}
+
+\section{Separating the observations}\label{separation}
+
+The following lemma is the main step. All observations in its statement are defined on the full binary shift.
+
+\begin{lemma}\label{avoid}
+Let $(s_i)_{i\ge1}$ and $(t_i)_{i\ge1}$ be injective sequences in $\G$. Suppose that $u,v$ have values in the same finite set $A$ and that on $X_\phi$,
+\[
+                   v\ne u(h\,\cdot)\qquad\text{for every }h\in\G
+\]
+as functions. For every finite $\cB$ and every $r$ there is a refinement preserving $(\cB,r)$, a finite set $I$ of indices and a word $w\in A^I$ such that, on the new compact space,
+\[
+   (v(s_i x))_{i\in I}=w\quad\text{for some }x,\qquad
+   (u(t_i y))_{i\in I}\ne w\quad\text{for every }y.
+\]
+\end{lemma}
+\begin{proof}
+Put $U=u\circ\phi$ and $V=v\circ\phi$ on $\Om$. The hypothesis holds on this source by density. If $U$ is constant, a single index suffices without refinement. Otherwise fix two ordinary patches forcing distinct values of $U$, with common footprint $P$. Fix the constant $\eta$ from Lemma~\ref{rows} for this list. Take the preservation patches of Lemma~\ref{catalog} with footprints contained in $P_*$. In addition there will be one protected option consisting of an entire occurrence of the word on the $V$ side.
+
+\head{Two sizes of prescribed regions.}
+Choose a basic patch forcing one value of $V$, with footprint $Q_0$. A protected copy centered at $s_j p$ can interfere with an ordinary request at $t_i h p$ only if
+\[
+               t_i h=d s_j \quad\text{for some } d\in D_0=P^{-1}Q_0.
+\]
+For every $d\in D_0$, choose a special patch which fixes $V(z)$ and $U(dz)$ to \emph{different} values. Such a patch exists by the hypothesis and continuity. Choose $Q_1$ containing $Q_0$ and all special footprints. Set $D_1=P^{-1}Q_1$. Special patches can cause additional conflicts for elements of $D_1\setminus D_0$. We shall use them at fewer than $\eta N/4$ positions. This order of choices avoids any need for patches that control translations on a set defined in terms of their own enlarged support.
+
+Choose $N$ arbitrarily large and select $N$ common indices $I$ from the two sequences. Require the sets within each of the following families to be pairwise disjoint:
+\[
+\begin{array}{lll}
+   P^{-1}P\,t_i,& P_*^{-1}P\,t_i,& D_1^{-1}t_i \quad (i\in I),\\
+   Q_1 s_j,& D_1 s_j &\phantom{D_1^{-1}t_i }\quad(j\in I).
+\end{array}
+\]
+Each previously chosen index forbids only finitely many further indices in either sequence. In particular, for any $h$, the relation $t_i h=d s_j$, $d\in D_1$, pairs a given $i$ with at most one $j$ and a given $j$ with at most one $i$. The element $d$ is then unique.
+
+\head{Protecting a word against many collisions.}
+For $h\in\G$ let
+\[
+       M_h=\{(i,j,d)\in I^2\times D_0:t_i h=d s_j\}.
+\]
+We assign to each $j$ a type $\tau_j$, either basic or special with label $d\in D_0$. We claim that fewer than $\eta N/4$ types can be special while ensuring
+\begin{equation}\label{hit}
+ |M_h|\ge \eta N/2
+ \quad\Longrightarrow\quad
+ \text{some }(i,j,d)\in M_h\text{ has }\tau_i=\tau_j=d.
+\end{equation}
+To see this, choose types independently with probability $\eta/16$ of being special, uniformly distributed over the special labels conditional on that choice. Write $a=\eta/(16|D_0|)$. In $M_h$ each index occurs at most once on the left and once on the right. Greedily retain triples whose sets $\{i,j\}$ are pairwise disjoint. A chosen triple removes itself and at most two others, so at least $|M_h|/3$ survive. The success events of the retained triples are independent. Each has probability at least $a^2$, with probability $a$ when $i=j$. There are at most $N^2|D_0|$ elements $h$ to consider, since $h=t_i^{-1}d s_j$. The probability that \eqref{hit} fails anywhere is at most
+\[
+                  N^2|D_0|\exp(-a^2\eta N/6).
+\]
+This tends to zero. Markov's inequality bounds the probability of at least $\eta N/4$ special sites by $1/4$. Fix a successful assignment for sufficiently large $N$.
+
+At each $s_j$ place the patch of type $\tau_j$. This is a single option in a new layer of protected requests. Give basic placements footprint $Q_0$ and special ones footprint $Q_1$. The sets $Q_1s_j$ are disjoint. Let $w_j$ be the forced value of $V$ at this placement. Suppose an insertion map $\rho$ realizes this option at $p$. For a triple supplied by \eqref{hit}, its patch at $s_j p$ forces
+\[
+            U(\rho(t_i h p))=U(d\rho(s_j p))\ne w_i
+\]
+on the prescribed data. Indeed, the patch at $s_i p$ has the very same type $d$ as the one at $s_j p$.
+
+\head{Eliminating the word everywhere else.}
+At $t_i$ ask for an ordinary patch forcing $U\ne w_i$, using the two distinct available values. Lemma~\ref{rows} gives at least $\eta N$ successful singleton rows at every $x$. Apply the selection rule of Section~\ref{preserve} with $R=\bigcup_{i\in I}Pt_i$ to the $r$ preservation layers and the new layer. Delete ordinary requests meeting retained protected footprints and perform the insertions. The resulting map $\rho$ preserves $(\cB,r)$. The whole option occurs at some $p$, so $\phi(\rho(p))$ witnesses the word $w$ on the $v$ side.
+
+Fix any $x\in\Om$. At most $r$ rows at $x$ are lost to preservation requests, since each placement meets at most one $Pt_i x$ and at most one placement per layer meets $Rx$, and at most one whole-word option can affect these rows. If some successful ordinary row remains, we have a discrepancy. Otherwise, taking $r<\eta N/4$, an option at some $p$ must meet more than $3\eta N/4$ of the successful rows. In particular $x=hp$ for a unique $h$, since an intersection puts the two points in the same free orbit. Each special placement of this option can affect at most one row by disjointness of the $D_1^{-1}t_i$. All but fewer than $\eta N/4$ of the affected rows must therefore meet basic placements. They give distinct triples in $M_h$, so \eqref{hit} applies. It gives a discrepancy at $x$ even if the corresponding ordinary request was deleted. Equivariance converts the discrepancy to
+\[
+                        u(t_i\phi(\rho(x)))\ne w_i .
+\]
+The finite disjunction of these inequalities is clopen and passes to $X_{\phi\rho}$. This completes the proof.
+\end{proof}
+
+\section{Passing to a compact system}\label{limit}
+
+\begin{proof}[Proof of Theorem~\ref{strong}]
+Begin with $\phi_0$ reading an unrestricted layer of $\Om$, so $X_{\phi_0}=\bb^\G$. We make countably many successive refinements. At stage $n\ge1$ preserve $(\cB_n,n+1)$, where the finite increasing lists $\cB_n$ exhaust the ambient clopen sets and contain the two sets given by $b=0,1$ from the start. Thus each assertion
+\[
+                    b(x)=0,\quad b(gx)=1
+                    \quad\text{for some }x\quad(g\ne1)
+\]
+remains true. Here the two conditions are imposed on the same point. This also distinguishes any two translates of $b$ by a change of variable.
+
+Include all finite subsets of $\G$ as an additional unbounded family. Schedule the following countably many tasks, each at a finite stage.
+\begin{enumerate}
+\item For each family and each ambient clopen meeting the current compact space, apply Lemma~\ref{basic}(1). If the intersection is empty, all later intersections are empty.
+\item For each nonidentity element use Lemma~\ref{basic}(2).
+\item For every prescribed pair of sequences and every pair of ambient observations into the same finite alphabet $\{1,\ldots,k\}$, check whether $v=u(h\,\cdot)$ for some $h$ on the current space. If it holds it persists. Otherwise use Lemma~\ref{avoid}, adding the clopen set witnessing the resulting $v$-word to all subsequent preservation lists.
+\end{enumerate}
+The lists remain finite at each stage. The nested compact spaces have a nonempty intersection $X$. Every universal condition already achieved holds on $X$. Each protected positive intersection survives by compactness, since the test is closed and it meets every subsequent space. This includes the witness in the third task. Any finite-valued continuous observation on $X$ is determined by finitely many binary coordinates, by compactness. It extends to an ambient observation by assigning arbitrary values on unused patterns. The third task therefore gives property 3, and the first two give minimality and freeness.
+
+To verify mixing, take any finite tuple of ambient clopens meeting $X$. At some stage the preservation lists contain them and the permitted tuple length is large enough. At that stage all sufficiently separated translates intersect by mixing on the source. Every one of those intersections persists, whatever the displacements. Passing to clopen subsets gives the result for relatively open sets.
+\end{proof}
+
+\section{Disjoint realizations}\label{many}
+
+Two minimal actions of the same group are disjoint if every closed invariant subset of their product projecting onto both spaces is the whole product. This is equivalent to minimality of the product, since every nonempty closed invariant subset projects onto each factor. The following construction gives this property simultaneously for many actions.
+
+\begin{theorem}\label{perfect}
+In Theorem~\ref{strong} prescribe also, for each $k\ge2$, countably many subgroups $\Lambda\le\G^k$ with infinite projection on each coordinate. There is a continuous injection $\xi\mapsto X_\xi$ of $\bb^{\Nat}$ into the space of binary $\G$-subshifts, with its Vietoris topology, such that every $X_\xi$ satisfies Theorem~\ref{strong} and
+\[
+       X_{\xi_1}\times\cdots\times X_{\xi_k}
+       \quad\text{is minimal under }\Lambda
+\]
+for every prescribed $\Lambda$ and every ordered tuple of distinct parameters.
+\end{theorem}
+
+\begin{lemma}\label{product}
+Given $k$ stages $\phi_j$, clopen sets $B_j$ meeting their respective compact spaces and a subgroup $\Lambda\le\G^k$ with infinite coordinate projections, we may refine the stages separately so that a finite subset of $\Lambda$ sends every product point into $\prod_j B_j$ by at least one of its elements. We may preserve any previously fixed finite lists and tuple lengths in the respective stages.
+\end{lemma}
+\begin{proof}
+Use induction on $k$, starting with Lemma~\ref{basic}(1) for all finite subsets of the infinite subgroup. For $k>1$, choose a patch in each $\phi_j^{-1}(B_j)$, $j>1$, and let $K$ be finite and symmetric, containing $1$ and all differences $P^{-1}P$ for their footprints. There is an infinite sequence in $\Lambda$ whose projections are $K$-separated in every coordinate. In fact, finitely many earlier terms exclude a finite union of cosets of kernels of the projections. To see directly that there is another term, choose independently for each projection $j$ a uniform element of a finite set in $\Lambda$ having $M$ distinct $j$th coordinates and size $M$. Take the product of the $k$ chosen elements in order. Conditional on the other choices its $j$th coordinate is uniform on $M$ distinct possibilities. Taking $M$ larger than the sum of the numbers of forbidden coordinates, the union bound gives a permissible product.
+
+Use Lemma~\ref{basic}(1) on the first space with all finite subsets of the first projection of this sequence. We obtain a finite subset $E$ of the sequence whose first coordinates send each point into $B_1$ at least once. For $j>1$, the clopen set
+\[
+                   B'_j=\bigcap_{a\in E}a_j^{-1}B_j
+\]
+meets $X_{\phi_j}$ by disjointness of the chosen patch supports and density of $\Om$. Apply induction to the projection of $\Lambda$ on the last $k-1$ coordinates with the targets $B'_j$. Lift the finite resulting set to $D\subset\Lambda$. For each product point choose $d\in D$ that takes the last coordinates into those intersections. Now some $a\in E$ takes the first coordinate of the translated point into $B_1$. The other coordinates stay in their targets by the definition of $B'_j$. Thus $ED$ works.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{perfect}]
+Add the diagonal subgroup of $\G^2$ to the list at $k=2$. Run Section~\ref{limit} on a binary tree, copying each stage to its two children before refining them separately. Perform the $n$th individual task at every node of level $n$, protecting all earlier requirements along its branch. Enumerate the product tasks consisting of a prescribed group and an ordered tuple of ambient basic clopens. At level $n$ perform the first $n$ product tasks on every ordered tuple of distinct nodes of the appropriate length at that level, in a finite succession of refinements by Lemma~\ref{product}. Skip a task if any target misses its current space. The finite covering property survives all later shrinkings.
+
+Any finite tuple of distinct branches eventually occupies distinct nodes. A basic rectangle meeting the limiting product thus receives its cover, proving minimality. The diagonal condition ensures two different branches give different spaces, since the diagonal inside the square of an infinite space would contradict minimality. Finally, whether a fixed clopen cylinder meets $X_\xi$ is decided at a finite level independent of $\xi$ by preservation with $k=1$ in \eqref{pres}. These predicates and their complements generate the Vietoris topology on compact subsets of the binary shift. This proves continuity.
+\end{proof}
+
+\begin{corollary}
+For each marking in Theorem~\ref{main} one can take a Cantor family of realizations such that every finite product of distinct members is minimal for the diagonal action of $G$. In Corollary~\ref{time}, one can require every finite product of distinct members, with arbitrary nonzero integer powers in the different coordinates, to be minimal.
+\end{corollary}
+\begin{proof}
+In the central quotient construction include the diagonal copies of $G$ in all finite powers of $\G$. For the time map include the cyclic groups generated by $(z^{m_1},\ldots,z^{m_k})$ with every $m_i\ne0$. These are countably many prescriptions with infinite coordinate projections.
+\end{proof}
+
+There are two different sources of rigidity here. A map from one member onto another would give a proper invariant graph in a product and is excluded by disjointness. For a self-map the diagonal already prevents product minimality. The separation of observations in Lemma~\ref{avoid} handles exactly this case.
+
+\section{A finite count for the separation argument}\label{finite}
+
+Here is a second proof of the choice in \eqref{hit}. It uses an integer inequality, which is also convenient for checking the constants independently.
+
+\begin{proposition}\label{switch}
+Let $I$ have size $N$ and let an alphabet of size $q$ have $D$ distinguished letters. Consider $L$ directed partial matchings on $I$, loops allowed, each with at least $3m$ edges, each edge bearing a distinguished letter. A directed partial matching has at most one edge starting and at most one ending at any vertex. For $m,b\ge1$, if
+\[
+       L\left(\frac{q^2}{q^2+1}\right)^m+\frac{ND}{bq}<1,
+\]
+there is a labeling of $I$ with fewer than $b$ distinguished occurrences such that every matching has an edge with both endpoints labeled by its letter.
+\end{proposition}
+
+\begin{proof}
+Fix a matching $E$ and write $B(E)$ for the set of labelings that miss all its edges. Take an edge $(i,j)$ labeled $c$ and delete every edge incident with $i$ or $j$, leaving $E'$. At most three edges were deleted. Resetting both endpoints to $c$ sends $B(E)$ into $B(E')\setminus B(E)$. We can recover the original labeling if given the two old letters, even when $i=j$. Consequently
+\[
+              (q^2+1)|B(E)|\le q^2 |B(E')|.
+\]
+Iterating $m$ times gives the first term after summing over matchings and dividing by $q^N$. Among all labelings, the total number of distinguished positions, counted with multiplicity, is $NDq^{N-1}$. This gives the second term by counting the labelings with at least $b$ such positions. The strict inequality leaves a labeling outside both exceptional sets.
+\end{proof}
+
+In Lemma~\ref{avoid} take $D=|D_0|$, one letter per element, with the remaining letters all selecting the basic patch. Fix an integer $q\ge16D/\eta$. With $b=\lceil\eta N/4\rceil$ and $m=\lfloor\eta N/6\rfloor$, the second term is at most $1/4$, and the first tends to zero since $L\le N^2D$. This proves the required choice for large $N$.
+
+\head{Formal verification.}
+The Lean files prove the finite count, its application to overlaps $t_i h=d s_j$, and the final loss estimate with the placement hypotheses explicit. They also verify the central quotient and the deduction of the full centralizer from the observation condition. In the latter deduction one needs only the two bits at $1$ and $g$ for each $g$. The construction on $\Om$, the asymptotic estimates and the compact limit arguments are proved in the text.
+
+\section*{Acknowledgment}
+Astra, an OpenAI AI assistant, proposed the exact realization problem while reading the work on minimal subdynamics. Astra developed the constructions and proofs, checked the literature and the finite collision argument, and wrote the manuscript. The accompanying verification files describe their scope separately.
+
+\begin{thebibliography}{9}
+\bibitem{BF}
+A.~Bernshteyn and J.~Frisch,
+\emph{Flows with minimal subdynamics},
+\href{https://arxiv.org/abs/2509.03139v2}{arXiv:2509.03139v2} (2025).
+
+\bibitem{CP}
+M.~I.~Cortez and S.~Petite,
+\emph{Realization of big centralizers of minimal aperiodic actions on the Cantor set},
+\href{https://doi.org/10.3934/dcds.2020153}{Discrete Contin. Dyn. Syst. \textbf{40} (2020), 2891--2901}.
+
+\bibitem{FSZ}
+J.~Frisch, B.~Seward and A.~Zucker,
+\emph{Minimal subdynamics and minimal flows without characteristic measures},
+\href{https://doi.org/10.1017/fms.2024.41}{Forum Math. Sigma \textbf{12} (2024), e58, 1--10}.
+
+\bibitem{Z}
+A.~Zucker,
+\emph{Minimal flows with arbitrary centralizer},
+\href{https://doi.org/10.1017/etds.2020.128}{Ergodic Theory Dynam. Systems \textbf{42} (2022), 310--320}.
+\end{thebibliography}
+\end{document}

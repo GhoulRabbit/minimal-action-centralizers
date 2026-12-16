@@ -1,0 +1,5 @@
+directed partial matchings with labels 20723
+matching and assignment pairs 4762341
+matchings with loops 11190
+matchings with a nonloop edge ending at a source 18256
+one-edge switching inequalities 78430
