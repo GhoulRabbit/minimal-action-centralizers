@@ -30,4 +30,4 @@ Running `python checks.py` in Python 3.10 or later reproduces [the finite checks
 
 Zirun Nie (2026). *Exact centralizers of minimal Cantor actions*. Version 1.0. https://github.com/GhoulRabbit/minimal-action-centralizers/tree/v1.0
 
-Astra, an OpenAI AI assistant, proposed the problem during a literature review, developed and checked the proofs, and prepared the manuscript, verification code and accompanying materials. The paper contains the acknowledgment.
+Astra, an AI assistant from OpenAI, proposed the problem during a literature review, developed and checked the proofs, and prepared the manuscript, verification code and accompanying materials. The paper contains the acknowledgment.
